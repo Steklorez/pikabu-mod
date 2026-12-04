@@ -1,6 +1,6 @@
 {
-  "v": 43,
-  "date": "2026-12-04",
+  "v": 45,
+  "date": "2026-12-05",
   "rx": {
     "admBase": [
       "^\\s*(реклама|рекламодатель)(?![а-яё])[\\s\\S]{0,300}?(?:^|[^а-яё])(инн|erid)(?![а-яё])",
@@ -77,7 +77,9 @@
     "body:not(:has(#companies-info)) .story:has(.story__advert-info):not([data-page=\"true\"])",
     "body:not(:has(#companies-info)) .story[data-caof=\"1\"]:not([data-page=\"true\"])",
     "div.thematic-campaign",
-    "[class*=\"try-neuro__host--\"]"
+    "[class*=\"try-neuro__host--\"]",
+    ".story ~ div:not(.story):has(a[href*=\"neuro.pikabu.ru\"])",
+    ".story ~ div:not(.story):has([class*=\"neuro-\"])"
   ],
   "authors": [
     "12291975"
