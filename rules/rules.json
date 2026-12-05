@@ -1,5 +1,5 @@
 {
-  "v": 45,
+  "v": 46,
   "date": "2026-12-05",
   "rx": {
     "admBase": [
@@ -79,7 +79,8 @@
     "div.thematic-campaign",
     "[class*=\"try-neuro__host--\"]",
     ".story ~ div:not(.story):has(a[href*=\"neuro.pikabu.ru\"])",
-    ".story ~ div:not(.story):has([class*=\"neuro-\"])"
+    ".story ~ div:not(.story):has([class*=\"neuro-\"])",
+    "[class*=\"__host--\"]:has(a[href*=\"neuro.pikabu.ru\"][href*=\"-in-feeds\"]):not(:has(.story))"
   ],
   "authors": [
     "12291975"
