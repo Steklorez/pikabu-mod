@@ -1,6 +1,17 @@
 {
- "latest": "1.27",
+ "latest": "1.28",
  "versions": [
+  {
+   "v": "1.28",
+   "app": "1.22.11",
+   "date": "2026-12-16",
+   "size": 13926700,
+   "sha256": "a0d33d1f217f5640c672e9bc649af9ce89dad60790d7a697685f44a43a951489",
+   "apk": "https://github.com/Steklorez/pikabu-mod/releases/download/1.22.11-m1.28/pikabu-mod-1.22.11-m1.28.apk",
+   "notes": [
+    "Тема как в системе: светлая и тёмная тема переключаются вместе с телефоном (Android 10 и новее)"
+   ]
+  },
   {
    "v": "1.27",
    "app": "1.22.11",
