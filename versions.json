@@ -1,6 +1,17 @@
 {
- "latest": "1.28.1",
+ "latest": "1.28.2",
  "versions": [
+  {
+   "v": "1.28.2",
+   "app": "1.22.11",
+   "date": "2026-12-18",
+   "size": 13926700,
+   "sha256": "e0e56e6e1cfd926e5689ed2c385b5c3cfd923186d9b07fd6cdb35c446c1f2748",
+   "apk": "https://github.com/Steklorez/pikabu-mod/releases/download/1.22.11-m1.28.2/pikabu-mod-1.22.11-m1.28.2.apk",
+   "notes": [
+    "Видео: скопировать ссылку и поделиться из меню «…»"
+   ]
+  },
   {
    "v": "1.28.1",
    "app": "1.22.11",
