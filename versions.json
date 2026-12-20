@@ -1,6 +1,17 @@
 {
- "latest": "1.28.4",
+ "latest": "1.28.5",
  "versions": [
+  {
+   "v": "1.28.5",
+   "app": "1.22.11",
+   "date": "2026-12-20",
+   "size": 13926700,
+   "sha256": "6e90e85fa8c30ce05a08e6565fb292916aed1728e1fbef57f23eda0c5826ab00",
+   "apk": "https://github.com/Steklorez/pikabu-mod/releases/download/1.22.11-m1.28.5/pikabu-mod-1.22.11-m1.28.5.apk",
+   "notes": [
+    "Можно скрыть бустнутые посты (с ракетой)"
+   ]
+  },
   {
    "v": "1.28.4",
    "app": "1.22.11",
