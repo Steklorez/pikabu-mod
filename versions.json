@@ -1,6 +1,17 @@
 {
- "latest": "1.28.5",
+ "latest": "1.28.6",
  "versions": [
+  {
+   "v": "1.28.6",
+   "app": "1.22.11",
+   "date": "2026-12-20",
+   "size": 13926700,
+   "sha256": "037cc39e8e052a5d3243efbee776bc2a8d782368ae5ea03115ac4ca7a6e72171",
+   "apk": "https://github.com/Steklorez/pikabu-mod/releases/download/1.22.11-m1.28.6/pikabu-mod-1.22.11-m1.28.6.apk",
+   "notes": [
+    "Отметки голоса «−/+» нажимаются по всей области, без прыжков при голосе"
+   ]
+  },
   {
    "v": "1.28.5",
    "app": "1.22.11",
