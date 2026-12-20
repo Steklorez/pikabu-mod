@@ -1,6 +1,17 @@
 {
- "latest": "1.28.3",
+ "latest": "1.28.4",
  "versions": [
+  {
+   "v": "1.28.4",
+   "app": "1.22.11",
+   "date": "2026-12-20",
+   "size": 13926700,
+   "sha256": "0b4fc163a34c1d731fe0cf8c602a244028ad35beedd4fe43bd4ab24899a6827b",
+   "apk": "https://github.com/Steklorez/pikabu-mod/releases/download/1.22.11-m1.28.4/pikabu-mod-1.22.11-m1.28.4.apk",
+   "notes": [
+    "Можно скрыть посты авторов Пикабу+"
+   ]
+  },
   {
    "v": "1.28.3",
    "app": "1.22.11",
