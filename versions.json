@@ -1,6 +1,17 @@
 {
- "latest": "1.28.2",
+ "latest": "1.28.3",
  "versions": [
+  {
+   "v": "1.28.3",
+   "app": "1.22.11",
+   "date": "2026-12-20",
+   "size": 13926700,
+   "sha256": "f5af3458a69518ab691e353994c38f6d8ddc054e0c7f80f52a52162e0c86bb33",
+   "apk": "https://github.com/Steklorez/pikabu-mod/releases/download/1.22.11-m1.28.3/pikabu-mod-1.22.11-m1.28.3.apk",
+   "notes": [
+    "Можно скрыть спонсорские посты"
+   ]
+  },
   {
    "v": "1.28.2",
    "app": "1.22.11",
