@@ -1,6 +1,17 @@
 {
- "latest": "1.31",
+ "latest": "1.31.1",
  "versions": [
+  {
+   "v": "1.31.1",
+   "app": "1.22.11",
+   "date": "2026-12-25",
+   "size": 13943084,
+   "sha256": "2a6c8aee708e7272b110287aa6fb3f539a9020bbd0319ad40b73a785f128da51",
+   "apk": "https://github.com/Steklorez/pikabu-mod/releases/download/1.22.11-m1.31.1/pikabu-mod-1.22.11-m1.31.1.apk",
+   "notes": [
+    "Раздел при запуске и настройка Пикабу «Лента по умолчанию» меняются вместе"
+   ]
+  },
   {
    "v": "1.31",
    "app": "1.22.11",
