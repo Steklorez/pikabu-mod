@@ -1,6 +1,18 @@
 {
- "latest": "1.33",
+ "latest": "1.33.1",
  "versions": [
+  {
+   "v": "1.33.1",
+   "app": "1.22.11",
+   "date": "2027-01-02",
+   "size": 13943084,
+   "sha256": "4b8fe39a2599c018594e47d68fae7a22b4aebac61f236d1321da58fe51b8ce9e",
+   "apk": "https://github.com/Steklorez/pikabu-mod/releases/download/1.22.11-m1.33.1/pikabu-mod-1.22.11-m1.33.1.apk",
+   "notes": [
+    "Полоса прокрутки видео удобнее в портретном режиме",
+    "Исправления"
+   ]
+  },
   {
    "v": "1.33",
    "app": "1.22.11",
